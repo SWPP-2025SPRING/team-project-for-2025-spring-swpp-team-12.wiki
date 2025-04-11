@@ -4,7 +4,19 @@ Welcome to the team-project-for-2025-spring-swpp-team-12 wiki!
 <br/> 
 
 # About Us
-[Description](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Description)
+## Members
+- 박건형: PM
+- 강연진: 서기
+- 박세희
+- 바하레
+- 유동훈
+- 조형준
+
+## Development Environment
+```
+Unity 2021.3.45f
+Blender 4.3.2
+```
 
 <br/>
 
