@@ -6,9 +6,11 @@ Welcome to the team-project-for-2025-spring-swpp-team-12 wiki!
 # About Us
 [Description](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Description)
 
+<br/>
 
 # About our game
 
+<br/>
 
 # Sprint Retrospective
 ## Sprint1
@@ -16,4 +18,5 @@ Welcome to the team-project-for-2025-spring-swpp-team-12 wiki!
 ## Sprint3
 ## Sprint4
 
+<br/>
 # Meetings
