@@ -1,8 +1,10 @@
 Welcome to the team-project-for-2025-spring-swpp-team-12 wiki!
 
 
-# About Us
+<br/> 
 
+# About Us
+[Description](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Description)
 
 
 # About our game
