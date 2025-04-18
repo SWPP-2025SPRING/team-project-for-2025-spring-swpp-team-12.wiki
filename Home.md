@@ -27,10 +27,15 @@ Blender 4.3.2
 
 <br/>
 
-# Meetings
+# Meetings Before Sprint
+## Meetings for Brainstroming
 [0326 first meeting](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0326-first-meeting)    
 [0328 brainstorming](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0328-brainstorming)    
 [0407 idea developing](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0407-Developing)    
 [0411 mini meeting](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0411-mini-meeting)
+
+## Meetings for Draft Writing
+[0415 meetings for draft writing (2)](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0415-meeting-for-draft-writing-(2))
+
 
 <br/>
