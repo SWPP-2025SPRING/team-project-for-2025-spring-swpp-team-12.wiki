@@ -37,6 +37,7 @@ Blender 4.3.2
 ## Meetings for Draft Writing
 [0414 meetings for draft writing (1)](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0414-meeting-for-draft-writing-(1))    
 [0415 meetings for draft writing (2)](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0415-meeting-for-draft-writing-(2))    
+[0418 meetings for draft writing (3)](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0418-meeting-for-draft-writing-(3))
 
 
 
