@@ -41,6 +41,8 @@ Blender 4.3.2
 [0420 feedback for draft & ppt](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0420-feedback-for-draft-&-ppt)
 
 ## Meetings for Proposal Writing
-[https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0420-presentation-self%E2%80%90feedback](0420 presentation self-feedback)    
+[https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0424-planning-&-division-of-roles](0424 planning & division of roles)
+
+
 
 <br/>
