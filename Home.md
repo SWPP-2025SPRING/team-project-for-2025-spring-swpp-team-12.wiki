@@ -42,7 +42,7 @@ Blender 4.3.2
 
 ## Meetings for Proposal Writing
 
-[0424 planning & division of roles](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0424-planning-&-division-of-roles)
+[0424 planning & division of roles](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0424-planning-&-division-of-roles)        
 [0425 final self-feedback](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0425-final-self%E2%80%90feedback)
 
 
