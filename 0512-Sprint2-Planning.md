@@ -1,5 +1,3 @@
-# 0512 Sprint2 planning
-
 대면 참여: 강연진, 박건형, 박세희, 유동훈, 조형준
 
 # Pair Programming
