@@ -27,6 +27,7 @@ Blender 4.3.2
 [Sprint2 Planning](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/0512-Sprint2-Planning)    
 [Sprint2 Midterm Inspection](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Sprint2-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80-%ED%9A%8C%EC%9D%98)   
 ## Sprint3
+[Sprint3 Planning](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Sprint3-Planning)
 ## Sprint4
 
 <br/>
