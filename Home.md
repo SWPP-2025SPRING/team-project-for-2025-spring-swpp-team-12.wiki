@@ -29,6 +29,7 @@ Blender 4.3.2
 ## Sprint3
 [Sprint3 Planning](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Sprint3-Planning)
 ## Sprint4
+[Sprint4 대화 내역](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-12/wiki/Sprint4-%EB%8C%80%ED%99%94%EB%82%B4%EC%9A%A9)
 
 <br/>
 
